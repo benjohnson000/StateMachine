@@ -1,0 +1,10 @@
+{
+  "name": "com.benjohnson.statemachine",
+  "version": "1.0.0",
+  "displayName": "State Machine",
+  "description": "A simple state machine implementation for Unity.",
+  "author": {
+    "name": "Ben Johnson",
+    "url": "https://benjohnson0.itch.io/"
+  }
+}
